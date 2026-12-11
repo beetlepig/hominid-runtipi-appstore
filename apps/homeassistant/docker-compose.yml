@@ -1,6 +1,6 @@
 services:
   homeassistant:
-    image: 'ghcr.io/home-assistant/home-assistant:2026.12.0'
+    image: 'ghcr.io/home-assistant/home-assistant:2026.12.2'
     volumes:
       - '${APP_DATA_DIR}/data/homeassistant/config:/config'
       - '/etc/localtime:/etc/localtime:ro'
@@ -37,7 +37,7 @@ services:
       internal_port: 8123
       is_main: true
   ha-matter-server:
-    image: 'ghcr.io/matter-js/matterjs-server:1.4.0'
+    image: 'ghcr.io/matter-js/matterjs-server:1.6.1'
     volumes:
       - '/run/dbus:/run/dbus:ro'
       - '${APP_DATA_DIR}/data/matter:/data'
